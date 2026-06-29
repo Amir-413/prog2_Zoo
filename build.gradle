@@ -1,0 +1,22 @@
+plugins {
+    // Stellt die Tasks 'run' (Demo starten) und 'build' bereit.
+    id 'application'
+}
+
+application {
+    // Einstiegspunkt: die Demo-Main.
+    mainClass = 'zoo.Main'
+
+    // Saubere UTF-8-Ausgabe (Umlaute) auf der Konsole, v.a. unter Windows.
+    applicationDefaultJvmArgs = ['-Dstdout.encoding=UTF-8', '-Dstderr.encoding=UTF-8']
+}
+
+// Records und sealed types sind seit Java 17 finalisiert; entwickelt/getestet mit Java 25.
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+tasks.named('run') {
+    jvmArgs('-Dstdout.encoding=UTF-8', '-Dstderr.encoding=UTF-8')
+}

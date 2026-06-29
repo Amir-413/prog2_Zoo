@@ -1,0 +1,25 @@
+# Build-Ausgaben
+/build/
+/out/
+*.class
+
+# Gradle
+/.gradle/
+
+# IDE / Tooling
+/.claude/
+/.idea/
+*.iml
+/.vscode/
+/.settings/
+/bin/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Heruntergeladene Aufgaben-Artefakte (nicht Teil der Lösung)
+/b07_raw.md
+/zoo_uml.png
